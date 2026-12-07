@@ -111,13 +111,13 @@
       background: #f0f2f4;
     }
 
-    .intro-copy { max-width: 770px; }
-    .intro-copy p { color: #3b4856; font-size: 19px; line-height: 1.76; margin: 0 0 24px; }
+    .intro-copy { max-width: 710px; }
+    .intro-copy p { color: #3b4856; font-size: 18px; line-height: 1.68; margin: 0 0 16px; }
     .intro-copy p:last-child { margin-bottom: 0; }
     .intro strong, .interest strong { color: var(--ink); font-weight: 700; }
     .two-col { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: clamp(42px, 5.5vw, 80px); }
     .section-title h2 { font-size: clamp(29px, 3.5vw, 40px); line-height: 1.15; letter-spacing: -.05em; font-weight: 600; margin: 12px 0 0; }
-    .interest + .interest { border-top: 1px solid var(--border); padding-top: 30px; margin-top: 30px; }
+    .interest + .interest { border-top: 1px solid var(--border); padding-top: 24px; margin-top: 24px; }
     .paper + .paper { border-top: 1px solid var(--border); padding-top: 22px; margin-top: 22px; }
     .interest h3 { display: flex; align-items: baseline; gap: 12px; font-size: 21px; letter-spacing: -.025em; line-height: 1.4; font-weight: 600; margin-bottom: 9px; }
     .interest-icon { font-size: 22px; line-height: 1; flex: 0 0 auto; }
@@ -147,10 +147,18 @@
     .outside { padding-bottom: 108px; }
     .site-footer { border-top: 1px solid var(--border); padding: 22px 0 34px; text-align: center; }
     .site-footer p { margin: 0; color: var(--muted); font-family: "IBM Plex Mono", Consolas, monospace; font-size: 12px; letter-spacing: .04em; }
-    @media (max-width: 900px) and (min-width: 741px) {
+    @media (max-width: 900px) and (min-width: 801px) {
       .shell { width: min(100% - 54px, 840px); }
-      .intro, .two-col { grid-template-columns: 240px minmax(0, 1fr); gap: 40px; }
+      .intro, .two-col { grid-template-columns: 270px minmax(0, 1fr); gap: 30px; }
       .portrait img { width: 240px; }
+    }
+    @media (max-width: 800px) and (min-width: 741px) {
+      .shell { width: min(100% - 54px, 840px); }
+      .intro, .two-col { grid-template-columns: 1fr; gap: 28px; }
+      .intro-aside { display: flex; flex-direction: row-reverse; justify-content: flex-end; align-items: center; gap: 24px; }
+      .intro-aside h2 { margin: 0; }
+      .portrait img { width: 172px; height: 172px; }
+      .section-title h2 { margin-top: 6px; }
     }
     @media (max-width: 740px) {
       .shell { width: min(100% - 42px, 590px); }
@@ -165,7 +173,7 @@
     @media (max-width: 410px) {
       .portrait img { width: 144px; height: 144px; }
       .head-subtitle { font-size: 18px; }
-      .intro-copy p { font-size: 18px; line-height: 1.74; }
+      .intro-copy p { font-size: 18px; line-height: 1.68; }
       .interest p { font-size: 17.5px; }
       .paper h3 { font-size: 19.5px; }
       .identity-links { gap: 6px 10px; }
@@ -208,7 +216,8 @@
         </figure>
       </div>
       <div class="intro-copy">
-        <p>My research interests focus on the capabilities, limitations, and behavior of language models in tasks involving people, social groups, and human behavior. I am particularly interested in whether models can understand and apply social and cognitive capabilities reliably, how their judgments and performance vary across contexts and groups, and why these differences emerge. I also care about how model behavior affects people, especially when it leads to systematic bias, misunderstanding, or unequal outcomes. My work is grounded in LLM Behavioral Evaluation and Social NLP, with broader connections to Responsible and Trustworthy AI. Through controlled empirical research, I hope to better understand what language models can understand about people, where their capabilities break down, and how identified problems can be addressed.</p>
+        <p>My research interests focus on the capabilities, limitations, and behavior of language models in tasks involving people, social groups, and human behavior. I am particularly interested in whether models can understand and apply social and cognitive capabilities reliably, how their judgments and performance vary across contexts and groups, and why these differences emerge.</p>
+        <p>I also care about how model behavior affects people, especially when it leads to systematic bias, misunderstanding, or unequal outcomes. My work is grounded in LLM Behavioral Evaluation and Social NLP, with broader connections to Responsible and Trustworthy AI. Through controlled empirical research, I hope to better understand what language models can understand about people, where their capabilities break down, and how identified problems can be addressed.</p>
       </div>
     </section>
 
@@ -273,8 +282,8 @@
         <h2 id="outside-heading">Away from<br>the screen</h2>
       </div>
       <div>
-        <p>Outside of research, I enjoy cooking, discovering music, watching films, and hiking.</p>
-        <p>I like experimenting with new recipes and exploring music across different genres. Electropop has been on repeat lately. A good film or a walk somewhere new is always welcome.</p>
+        <p>Outside of research, I enjoy cooking, listening to music, watching films, and hiking. I've been listening to Ravyn Lenae's latest album lately, and Lorde is my favorite artist.</p>
+        <p>I like trying all kinds of spicy food, and I prefer hiking in dry, cool weather. :)</p>
       </div>
     </section>
 
